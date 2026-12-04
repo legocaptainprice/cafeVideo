@@ -1,0 +1,350 @@
+.cafe-header-navbar {
+    background-color: #db0404;
+}
+
+.cafe-notifications-box {
+    border: 2px solid #db0404;
+    background-color: #c6efff;
+}
+
+.cafe-sidebar-left {
+    background-color: #169f48;
+}
+
+.cafe-video-list-body {
+    background-color: #c6efff;
+}
+
+body, html {
+    background-color: #c6efff;
+}
+
+a {
+    background-color: #fb702d;
+}
+
+.cafe-watch-layout-body {
+    background-color: #c6efff;
+}
+
+.cafe-video-content h1 {
+    color: #00394c;
+}
+
+.cafe-video-content h2 {
+    color: #00394c;
+}
+
+.cafe-video-content h3 {
+    color: #00394c;
+}
+
+.cafe-video-content p {
+    color: #00394c;
+}
+
+.cafe-video-list-title {
+    background-color: #db0404;
+}
+
+h1, h2, h3 {
+    color: White;
+}
+
+p {
+    color: White;
+}
+
+.cafe-video-post-thumbnail-border {
+    border: 2px solid #ffffff;
+}
+
+.cafe-video-post-details p {
+    color: #00394c;
+}
+
+.cafe-search-box {
+    background: rgba(170, 0, 0, 0.25);
+}
+
+.cafe-search-box::placeholder {
+    color: White;
+}
+
+.cafe-search-box:focus {
+    background: rgba(170, 0, 0, 0.5);
+}
+
+.cafe-notifications-box-header-title {
+    background-color: #db0404;
+}
+
+.cafe-notifications-box-body-item {
+    border: 2px solid #ffffff;
+    background-color: #169f48;
+}
+
+.subscriptions-box-list {
+    border: 2px solid #ffffff;
+}
+
+.cafe-playlists-header-title {
+    background-color: #db0404;
+}
+
+.cafe-playlists-contents-box {
+    border: 2px solid #ffffff;
+}
+
+.cafe-comment-button {
+    background-color: #db0404;
+}
+
+.cafe-upload-button {
+    background-color: #fb702d;
+}
+
+.cafe-comment-box {
+    background-color: rgba(101,185,211, 0.75);
+    color: #00394c;
+}
+
+.cafe-comment-box::placeholder {
+    color: #00394c;
+}
+
+.cafe-watch-body {
+    border: 2px solid #ffffff;
+}
+
+.cafe-watch-video-stats {
+    border: 2px solid #ffffff;
+}
+
+.cafe-align-watch-description {
+    border: 2px solid #ffffff;
+}
+
+.cafe-comment-section-body {
+    border: 2px solid #ffffff;
+}
+
+.cafe-comment-layout-box {
+    border: 2px solid #ffffff;
+    background-color: #169f48;
+}
+
+.cafe-comment-layout-box h3 {
+    color: White;
+}
+
+.cafe-comment-layout-box p {
+    color: White;
+}
+
+.cafe-comment-likes {
+    border: 2px solid #ffffff;
+}
+
+.cafe-box-shadow-other {
+    border: 2px solid #ffffff;
+}
+
+.cafe-edit-bio-box {
+    border: 2px solid #ffffff;
+}
+
+input[type="radio"]:checked {
+  accent-color: #9d0000;
+}
+
+.cafe-account-settings-user-content {
+    border: 2px solid #ffffff;
+}
+
+.cafe-account-settings-row-layout {
+    border: 2px solid #ffffff;
+}
+
+.cafe-feature-gating-content {
+    border: 2px solid #ffffff;
+    background-color: #1b2538;
+}
+
+.cafe-modify-details-box {
+    background-color: #373038;
+}
+
+.cafe-account-settings-sidebar-title-layout {
+    border-bottom: 2px solid #8cd4ff;
+}
+
+.cafe-account-settings-title-underline {
+    border-bottom: 2px solid #8cd4ff;
+}
+
+.cafe-watch-description-title {
+    border-bottom: 2px solid #8cd4ff;
+}
+
+.cafe-watch-video-tags-title {
+    border-bottom: 2px solid #8cd4ff;
+}
+
+.cafe-watch-video-tags-title {
+    border-bottom: 2px solid #8cd4ff;
+}
+
+.cafe-addToPlaylist-box {
+    border: 2px solid #ffffff;
+}
+
+.cafe-comment-box:focus {
+    background-color: rgba(129,179,224, 1);
+}
+
+.cafe-comment-box:focus::placeholder {
+    color: White;
+}
+
+.cafe-watch-views-title-underline {
+    border-bottom: 2px solid #8cd4ff;
+}
+
+.cafe-watch-likes-title-underline {
+    border-bottom: 2px solid #8cd4ff;
+}
+
+.cafe-watch-video-stats-vertical-divider {
+    border: 1px solid #8cd4ff;
+}
+
+.help-general-box {
+    border: 2px solid #ffffff;
+    color: #00394c;
+}
+
+.help-general-box h1 {
+    color: #00394c;
+}
+
+.help-general-box h2 {
+    color: #00394c;
+}
+
+.help-general-box h3 {
+    color: #00394c;
+}
+
+.help-general-box p {
+    color: #00394c;
+}
+
+.cafe-login-body {
+    border: 2px solid #42d9c8;
+}
+
+.cafe-login-box {
+    background-color: #1b2538;
+}
+
+.cafe-register-body {
+    border: 2px solid #ffffff;
+}
+
+.sidebar-navigation-buttons {
+    background-color: #48cebe;
+}
+
+.sidebar-navigation-buttons:hover {
+    background-color: #b8fcfe;
+    color: #00394c;
+}
+
+.profile-menu-button {
+    background-color: #48cebe;
+}
+
+.profile-menu-button:hover {
+    background-color: #b8fcfe;
+}
+
+.profile-menu-button:hover p {
+    color: #00394c;
+}
+
+.notifications-side-content {
+    border: 2px solid #ffffff;
+}
+
+.notifications-main-content {
+    border: 2px solid #ffffff;
+}
+
+.login-buttons {
+    background-color: rgba(0, 0, 0, 0);
+    border: 2px solid #2D2A32;
+}
+
+.login-buttons:hover {
+    background-color: #ffffff;
+}
+
+.cafe-not-found h1 {
+    color: #00394c;
+}
+
+.cafe-not-found p {
+    color: #00394c;
+}
+
+.cafe-playlist-create-box {
+    background-color: #c6efff;
+    border: 2px solid #ffffff;
+    color: #00394c;
+}
+
+.cafe-playlist-create-box h2 {
+    color: #00394c;
+}
+
+.cafe-playlist-create-box h3 {
+    color: #00394c;
+}
+
+.cafe-playlist-create-box::placeholder {
+    color: #00394c;
+}
+
+.cafe-creation-input-box {
+    background-color: rgba(129,179,224, 0.75);
+}
+
+.cafe-creation-input-box:focus {
+    background-color: rgba(129,179,224, 0.9);
+}
+
+.cafe-creation-description-box {
+    border: 2px solid #ffffff;
+    color: #00394c;
+}
+
+.cafe-creation-description-box::placeholder {
+    color: #00394c;
+}
+
+.cafe-playlists-contents-box h3 {
+    color: #00394c;
+}
+
+.cafe-playlists-contents-box p {
+    color: #00394c;
+}
+
+.cafe-profile-showcases-row p {
+    color: #00394c;
+}
+
+.cafe-profile-showcase-bio-title-layout {
+    border-bottom: 2px solid #8cd4ff;
+}
