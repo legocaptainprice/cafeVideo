@@ -348,3 +348,76 @@ input[type="radio"]:checked {
 .cafe-profile-showcase-bio-title-layout {
     border-bottom: 2px solid #8cd4ff;
 }
+
+.cafe-login-title h1 {
+    color: #00394c;
+}
+
+.cafe-register-title h1 {
+    color: #00394c;
+}
+
+.cafe-login-body {
+    border: 2px solid #ffffff;
+}
+
+.login-buttons {
+    border: 2px solid #ffffff;
+}
+
+.login-buttons:hover {
+    color: #00394c;
+}
+
+.cafe-login-box {
+    background-color: rgba(129,179,224, 0.75);
+}
+
+.cafe-account-settings-user-details h1 {
+    color: #00394c;
+}
+
+.cafe-modify-details-box {
+    background-color: rgba(129,179,224, 0.75);
+}
+
+.cafe-feature-gating-content {
+    background-color: #169f48;
+}
+
+.cafe-account-settings-user-content-row p {
+    color: #00394c;
+}
+
+.cafe-feature-gating-content-text p {
+    color: White;
+}
+
+.cafe-upload-body {
+    color: #00394c;
+}
+
+.cafe-upload-body p {
+    color: #00394c;
+}
+
+.cafe-login-details p {
+    color: #00394c;
+}
+
+.cafe-upload-button {
+    background-color: #48cebe;
+}
+
+.cafe-upload-button:hover {
+    background-color: #b8fcfe;
+    color: #00394c;
+}
+
+input[type="radio"]:checked {
+    accent-color: #169f48;
+}
+
+.cafe-edit-bio-box {
+    color: #00394c;
+}

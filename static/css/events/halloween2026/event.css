@@ -222,3 +222,20 @@ input[type="radio"]:checked {
 #video-volume {
     accent-color: #fb702d;
 }
+
+.cafe-playlist-create-box {
+    background-color: #241C19;
+    border: 2px solid #88e032;
+}
+
+.cafe-creation-input-box {
+    background-color: rgba(55, 48, 56, 0.5);
+}
+
+.cafe-creation-input-box:focus {
+    background-color: rgba(55, 48, 56, 1);
+}
+
+.cafe-creation-description-box {
+    border: 2px solid #88e032;
+}
